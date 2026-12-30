@@ -2,7 +2,7 @@
 
 <p align="center"><strong><a href="https://zyadmustafi.github.io/zyad-studio/">OPEN ZYAD STUDIO ↗</a></strong> · <a href="#work">Work</a> · <a href="#research">Research</a> · <a href="#toolbox">Toolbox</a> · <a href="#contact">Contact</a> · <a href="https://github.com/zyadmustafi/zyad-studio">Source &amp; tests</a></p>
 
-**Zyad Mustafi**, cybersecurity master’s student at ENSA Marrakech.
+**Zyad Mustafi**, cybersecurity engineering student at ENSA Marrakech.
 
 ## Work
 
