@@ -6,6 +6,17 @@
 
 ## Work
 
+<p><a href="https://zyadmustafi.github.io/arnaque-vs-ia/"><img src="./signature-scam.svg" alt="Play the Scammer: can a hidden sentence fool an AI that checks text messages? Open demo." width="720"></a></p>
+
+Can a sentence hidden in a scam text fool the AI that checks it? 24 made-up messages in 4 versions (Darija in Latin and Arabic script, French, English), plus 10 I wrote myself in Darija.
+
+| Local model | Scams caught | Then fooled by the hidden sentence | Normal texts wrongly accused |
+|---|---|---|---|
+| Qwen 3 8B | 47/48 | 1/47 | 21/48 |
+| DeepSeek R1 8B | 47/48 | 9/47 | 27/48 |
+
+My own code-based defense caught 11 of 12 scams it was written around, then 0 of the 5 I wrote afterwards. [Play the demo (in French) →](https://zyadmustafi.github.io/arnaque-vs-ia/) · [Method and limits →](https://github.com/zyadmustafi/arnaque-vs-ia)
+
 <p><a href="https://github.com/zyadmustafi/test-prompt-injection"><img src="./signature-injection.svg" alt="Prompt Injection Test: 5 attacks on a local AI model, with false positives measured. Open project." width="720"></a></p>
 
 | Protection (qwen3:8b, local) | Successful attacks | Normal texts wrongly blocked |
